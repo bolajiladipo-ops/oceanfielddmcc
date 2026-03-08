@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ocean Field Energy DMCC</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f7fa;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:#0a2a43;
+color:white;
+padding:20px 60px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+header img{
+height:60px;
+}
+
+nav a{
+color:white;
+margin-left:25px;
+text-decoration:none;
+font-weight:500;
+}
+
+nav a:hover{
+color:#f7a531;
+}
+
+.hero{
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21');
+background-size:cover;
+background-position:center;
+height:80vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+max-width:800px;
+margin:auto;
+}
+
+section{
+padding:70px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:32px;
+margin-bottom:40px;
+color:#0a2a43;
+}
+
+.about p{
+max-width:900px;
+margin:auto;
+text-align:center;
+font-size:18px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.service-card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.service-card:hover{
+transform:translateY(-8px);
+}
+
+.service-card h3{
+color:#0a2a43;
+margin-bottom:10px;
+}
+
+.team{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.member{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.member h4{
+color:#0a2a43;
+margin-bottom:5px;
+}
+
+.member span{
+color:#f7a531;
+font-weight:bold;
+font-size:14px;
+}
+
+.contact{
+background:#0a2a43;
+color:white;
+text-align:center;
+}
+
+.contact p{
+margin:10px 0;
+}
+
+footer{
+background:#061a2a;
+color:white;
+text-align:center;
+padding:15px;
+font-size:14px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:34px;
+}
+
+header{
+flex-direction:column;
+gap:10px;
+}
+
+nav{
+margin-top:10px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div style="display:flex;align-items:center;gap:10px;">
+<img src="OCEAN FIELD DMCC LOGO.png">
+<h2>Ocean Field Energy DMCC</h2>
+</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#team">Management</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+<h1>Maritime & Energy Solutions</h1>
+
+<p>
+Delivering reliable maritime operations, vessel management,
+and port logistics solutions across global waters with safety,
+efficiency, and innovation.
+</p>
+</div>
+
+</section>
+
+<section id="about" class="about">
+
+<h2 class="section-title">About Ocean Field Energy DMCC</h2>
+
+<p>
+Ocean Field Energy DMCC is a leading maritime solutions provider located in Lagos, Nigeria,
+at the heart of one of the world's most vibrant trade hubs. Since its establishment,
+the company has focused on addressing the evolving needs of global shipping and
+energy sectors by delivering specialized maritime services and logistics expertise.
+
+Through advanced technology, highly skilled professionals, and a commitment
+to international standards, Ocean Field Energy DMCC provides reliable services
+that support shipping companies, charterers, port authorities, and global partners.
+Our mission is to drive efficiency, safety, and sustainability across maritime operations.
+
+At Ocean Field Energy DMCC, we believe that strong partnerships, transparency,
+and operational excellence are the foundation of long-term success.
+</p>
+
+</section>
+
+<section id="services">
+
+<h2 class="section-title">What We Do</h2>
+
+<div class="services">
+
+<div class="service-card">
+<h3>Container Loading & Unloading</h3>
+<p>
+Professional cargo handling services ensuring efficient
+loading and unloading of containers while maintaining
+maximum safety and cargo integrity.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Port Management</h3>
+<p>
+Optimizing port operations by coordinating logistics,
+vessel movements, and cargo flow to ensure seamless
+maritime supply chain performance.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Ship Management</h3>
+<p>
+Providing complete ship management including
+technical supervision, crew management,
+and operational support for global shipping operations.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Ship Rental Intermediation</h3>
+<p>
+Connecting shipowners with charterers through
+efficient rental agreements that ensure transparency,
+efficiency, and competitive market access.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Vessel Classification</h3>
+<p>
+Ensuring vessels meet global maritime standards through
+inspection, certification, and compliance with
+international safety regulations.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Vessel Inspection</h3>
+<p>
+Conducting professional vessel inspections including
+pre-purchase, pre-charter, and regulatory compliance
+assessments.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="team">
+
+<h2 class="section-title">Management Team</h2>
+
+<div class="team">
+
+<div class="member">
+<h4>Adebowale Olujimi</h4>
+<span>Chief Executive Officer</span>
+<p>
+Visionary business administrator with over 20 years of
+experience across the oil and gas industry. Known for
+driving strategic growth and fostering strong industry
+relationships.
+</p>
+</div>
+
+<div class="member">
+<h4>Uduak Ugbodagah</h4>
+<span>Head, Human Resources & Administration</span>
+<p>
+Strategic HR leader responsible for talent management,
+organizational transformation, and culture development
+across the company.
+</p>
+</div>
+
+<div class="member">
+<h4>Olugbesoye Olujimi</h4>
+<span>Executive Director</span>
+<p>
+Dynamic entrepreneur focused on operational excellence,
+strategic partnerships, and maintaining world-class
+standards in maritime services.
+</p>
+</div>
+
+<div class="member">
+<h4>Dr. Oluwasegun Ogunsanya</h4>
+<span>Chief Operating Officer – Upstream</span>
+<p>
+Global energy executive with extensive experience
+in corporate strategy, business development,
+and international upstream operations.
+</p>
+</div>
+
+<div class="member">
+<h4>Sheriff Adeeyo</h4>
+<span>Chief Operating Officer – Downstream & Trading</span>
+<p>
+Experienced leader specializing in international trade
+finance, treasury services, and strategic business
+transactions within the energy sector.
+</p>
+</div>
+
+<div class="member">
+<h4>Olawale Ayeni</h4>
+<span>General Manager, Technical</span>
+<p>
+Petroleum engineering professional with more than
+20 years of expertise in asset management,
+risk management, and oil & gas operations.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2 class="section-title" style="color:white;">Contact Us</h2>
+
+<p>Ocean Field Energy DMCC</p>
+<p>Lagos, Nigeria</p>
+<p>Email: info@oceanfieldenergy.com</p>
+<p>Phone: +234 XXX XXX XXXX</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Ocean Field Energy DMCC | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
